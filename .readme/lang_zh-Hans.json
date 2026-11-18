@@ -22,5 +22,39 @@
   "p_license_assets": "每个 APK 均在 `assets/licenses/docs/` 中包含署名摘要及完整的 Apache-2.0, GPL-3.0, MIT 和 OFL-1.1 许可证文本.",
   "h3_resource_layout": "资源结构",
   "p_resource_layout": "`strings.xml` 提供插件描述本地化; `plugin_instruction.md` 提供宿主侧展示的插件说明. `.python/normalize_offline_docs.py` 以只读方式校验生成后的离线文档. README 与 CHANGELOG 由 `.python/generate_markdown.py` 根据 JSON 源文件生成, 完整 CHANGELOG 输出到 `app/src/main/assets/doc/`",
-  "h3_links": "相关链接"
+  "h3_links": "相关链接",
+  "instruction_p_what": "Offline Docs 为 AutoJs6 提供离线文档: AutoJs6 主界面的 \"文档\" 页无需网络连接即可阅读完整的文档站点. 插件没有图标和独立界面.",
+  "instruction_h3_start": "开始使用",
+  "instruction_start_steps": [
+    "确认 AutoJs6 插件中心里本插件已启用.",
+    "在 AutoJs6 的 \"设置\" 中确认 \"文档源\" 为 \"本地文档\" (默认值).",
+    "打开 AutoJs6 主界面的 \"文档\" 页阅读."
+  ],
+  "instruction_h3_features": "主要功能",
+  "instruction_features": [
+    "**离线阅读**: 文档内容随插件安装在设备上, 阅读时无需网络连接.",
+    "**全文搜索**: 按标题与正文搜索, 并可从搜索结果直接跳到匹配的章节.",
+    "**单独更新**: 文档随插件更新, 无需更新 AutoJs6.",
+    "**校验**: AutoJs6 只加载通过签名与文件校验的本插件; 校验未通过或插件被停用时, \"文档\" 页显示 \"离线文档不可用\"."
+  ],
+  "instruction_h3_requirements": "运行要求",
+  "instruction_requirements": [
+    "Android 7.0 或更高版本, AutoJs6 6.8.0 或更高版本."
+  ],
+  "instruction_h3_faq": "常见问题",
+  "instruction_faq": [
+    {
+      "q": "\"文档\" 页显示 \"离线文档不可用\" 的处理",
+      "a": "本插件未安装, 未启用或未通过校验时会出现该页面. 点按 \"插件中心\" 安装或启用本插件; 也可以点按 \"切换至在线文档\", 改用需要网络连接的在线文档."
+    },
+    {
+      "q": "离线文档与在线文档的区别",
+      "a": "离线文档无需网络连接, 内容随插件更新; 在线文档需要网络连接, 内容保持最新. 两者在 \"设置\" 的 \"文档源\" 中切换, 切换后 \"文档\" 页随即刷新."
+    },
+    {
+      "q": "桌面上没有插件图标的原因",
+      "a": "插件只提供文档内容, 没有独立界面, 在 AutoJs6 的 \"文档\" 页中阅读."
+    }
+  ],
+  "instruction_p_more": "其他信息见 [项目主页]({{ repo_url }})."
 }

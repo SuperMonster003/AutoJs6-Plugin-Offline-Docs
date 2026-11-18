@@ -22,5 +22,39 @@
   "p_license_assets": "Cada APK contiene un resumen de atribuciones y los textos completos Apache-2.0, GPL-3.0, MIT y OFL-1.1 en `assets/licenses/docs/`.",
   "h3_resource_layout": "Estructura de recursos",
   "p_resource_layout": "`strings.xml` contiene descripciones localizadas del plugin; `plugin_instruction.md` contiene las instrucciones de uso que muestra el host. `.python/normalize_offline_docs.py` actúa como validador de solo lectura de la documentación sin conexión generada. README y CHANGELOG se generan desde fuentes JSON mediante `.python/generate_markdown.py`, y la salida CHANGELOG completa se escribe en `app/src/main/assets/doc/`",
-  "h3_links": "Enlaces"
+  "h3_links": "Enlaces",
+  "instruction_p_what": "Offline Docs ofrece a AutoJs6 documentación sin conexión: la página \"Documentos\" de la pantalla principal de AutoJs6 muestra el sitio de documentación completo sin conexión de red. El plugin no tiene icono ni interfaz propia.",
+  "instruction_h3_start": "Primeros pasos",
+  "instruction_start_steps": [
+    "Compruebe que este plugin está activado en el Centro de plugins de AutoJs6.",
+    "En \"Configuración\" de AutoJs6, compruebe que \"Fuente de la documentación\" es \"Documentos locales\" (el valor predeterminado).",
+    "Abra la página \"Documentos\" de la pantalla principal de AutoJs6 para leer."
+  ],
+  "instruction_h3_features": "Funciones principales",
+  "instruction_features": [
+    "**Lectura sin conexión**: la documentación se instala en el dispositivo con el plugin, así que leer no requiere conexión de red.",
+    "**Búsqueda de texto completo**: busca en los títulos y el cuerpo del texto, y lleva de un resultado directamente a la sección correspondiente.",
+    "**Actualizaciones independientes**: la documentación se actualiza con el plugin, sin actualizar AutoJs6.",
+    "**Verificación**: AutoJs6 solo carga este plugin después de verificar su firma y sus archivos; si la verificación falla o el plugin está desactivado, la página \"Documentos\" muestra \"La documentación sin conexión no está disponible\"."
+  ],
+  "instruction_h3_requirements": "Requisitos",
+  "instruction_requirements": [
+    "Android 7.0 o posterior, AutoJs6 6.8.0 o posterior."
+  ],
+  "instruction_h3_faq": "Preguntas frecuentes",
+  "instruction_faq": [
+    {
+      "q": "Casos en que la página \"Documentos\" muestra \"La documentación sin conexión no está disponible\"",
+      "a": "La página aparece cuando este plugin no está instalado, no está activado o no ha superado la verificación. Toque \"Centro de plugins\" para instalarlo o activarlo, o toque \"Cambiar a la documentación en línea\" para usar la documentación en línea, que requiere conexión de red."
+    },
+    {
+      "q": "Diferencias entre la documentación sin conexión y en línea",
+      "a": "La documentación sin conexión no requiere conexión de red y se actualiza con el plugin; la documentación en línea requiere conexión de red y se mantiene al día. Se cambia en \"Fuente de la documentación\" de \"Configuración\", y la página \"Documentos\" se recarga al instante."
+    },
+    {
+      "q": "Motivos por los que no hay icono en el escritorio",
+      "a": "El plugin solo aporta el contenido de la documentación y no tiene interfaz propia; se lee en la página \"Documentos\" de AutoJs6."
+    }
+  ],
+  "instruction_p_more": "Consulte la [página del proyecto]({{ repo_url }}) para más información."
 }
