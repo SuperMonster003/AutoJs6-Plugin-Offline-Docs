@@ -117,9 +117,11 @@ OfflineDocsPluginInfoService 透過 IPluginInfoProvider 發佈 PluginInfo. 宿�
 
 # v6.8.42
 
-###### 2026/11/17
+###### 2026/12/03
 
 * `優化` 外掛程式圖示重新設計為透明背景的單色圖案, 在淺色與深色主題下均清晰可辨
+* `優化` 離線文件同步到 AutoJs6 6.8.1 (最後一個版本): 綜述頁首增加停止維護說明; 新增從 6.7 升級到 6.8, 伴生包, 項目配置 (project.json), 調試, 調試腳本, PDF 文件, 表格, 鬧鐘, 相機, 影片與音頻等章節, 其餘頁面隨之更新
+* `優化` 指向 autojs6.com 的連結改為 GitHub 上的地址 (該域名將於 2027 年 3 月到期)
 
 # v6.8.41
 
@@ -173,8 +175,8 @@ app/src/main/assets/doc/CHANGELOG-*.md
 
 ******
 
-- [AutoJs6](https://docs.autojs6.com/)
-- [AutoJs6 Documentation](https://docs.autojs6.com/)
+- [AutoJs6](https://supermonster003.github.io/AutoJs6-Documentation/)
+- [AutoJs6 Documentation](https://supermonster003.github.io/AutoJs6-Documentation/)
 
 
 [16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/blob/master/docs/16kb.md)

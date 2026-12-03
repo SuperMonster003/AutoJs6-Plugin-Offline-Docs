@@ -117,9 +117,11 @@ OfflineDocsPluginInfoService는 IPluginInfoProvider를 통해 PluginInfo를 제�
 
 # v6.8.42
 
-###### 2026/11/17
+###### 2026/12/03
 
 * `개선` 플러그인 아이콘을 투명 배경의 단색 그림으로 새로 디자인하여 밝은 테마와 어두운 테마 모두에서 잘 보이도록 함
+* `개선` 오프라인 문서를 AutoJs6 6.8.1 (마지막 버전)에 맞춰 동기화. Overview 첫머리에 유지 관리 종료 안내를 추가하고 Upgrade to 6.8, Companion Pack, Project Config, Debugging, Debug Scripts, PDF, Xlsx, Alarms, Camera, Video, Audio 등의 장을 추가, 나머지 페이지도 함께 갱신
+* `개선` autojs6.com으로 연결되던 링크를 GitHub 주소로 변경함 (해당 도메인은 2027년 3월에 만료됨)
 
 # v6.8.41
 
@@ -173,8 +175,8 @@ app/src/main/assets/doc/CHANGELOG-*.md
 
 ******
 
-- [AutoJs6](https://docs.autojs6.com/)
-- [AutoJs6 Documentation](https://docs.autojs6.com/)
+- [AutoJs6](https://supermonster003.github.io/AutoJs6-Documentation/)
+- [AutoJs6 Documentation](https://supermonster003.github.io/AutoJs6-Documentation/)
 
 
 [16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/blob/master/docs/16kb.md)

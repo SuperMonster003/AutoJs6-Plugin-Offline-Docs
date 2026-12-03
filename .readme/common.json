@@ -3,7 +3,7 @@
   "icon_alt": "autojs6-plugin-offline-docs-ic-launcher",
   "repo_slug": "SuperMonster003/AutoJs6-Plugin-Offline-Docs",
   "license_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/blob/master/LICENSE",
-  "autojs6_docs_url": "https://docs.autojs6.com/",
+  "autojs6_docs_url": "https://supermonster003.github.io/AutoJs6-Documentation/",
   "plugin_application_id": "io.github.supermonster003.autojs6.plugin.offlinedocs",
   "plugin_id": "offline-docs",
   "plugin_engine": "offline-docs",

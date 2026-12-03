@@ -117,9 +117,11 @@ OfflineDocsPluginInfoService 通过 IPluginInfoProvider 发布 PluginInfo. 宿�
 
 # v6.8.42
 
-###### 2026/11/17
+###### 2026/12/03
 
 * `优化` 插件图标重新设计为透明背景的单色图案, 在亮色与暗色主题下都清晰可辨
+* `优化` 离线文档同步到 AutoJs6 6.8.1 (最后一个版本): 综述页首增加停止维护说明; 新增从 6.7 升级到 6.8, 伴生包, 项目配置 (project.json), 调试, 调试脚本, PDF 文档, 表格, 闹钟, 相机, 视频与音频等章节, 其余页面随之更新
+* `优化` 指向 autojs6.com 的链接改为 GitHub 上的地址 (该域名将于 2027 年 3 月到期)
 
 # v6.8.41
 
@@ -173,8 +175,8 @@ app/src/main/assets/doc/CHANGELOG-*.md
 
 ******
 
-- [AutoJs6](https://docs.autojs6.com/)
-- [AutoJs6 Documentation](https://docs.autojs6.com/)
+- [AutoJs6](https://supermonster003.github.io/AutoJs6-Documentation/)
+- [AutoJs6 Documentation](https://supermonster003.github.io/AutoJs6-Documentation/)
 
 
 [16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/blob/master/docs/16kb.md)

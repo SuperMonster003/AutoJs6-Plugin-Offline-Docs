@@ -6,9 +6,11 @@
 
 # v6.8.42
 
-###### 2026/11/17
+###### 2026/12/03
 
 * `優化` 外掛程式圖示重新設計為透明背景的單色圖案, 在淺色與深色主題下均清晰可辨
+* `優化` 離線文件同步到 AutoJs6 6.8.1 (最後一個版本): 綜述頁首增加停止維護說明; 新增從 6.7 升級到 6.8, 伴生包, 項目配置 (project.json), 調試, 調試腳本, PDF 文件, 表格, 鬧鐘, 相機, 影片與音頻等章節, 其餘頁面隨之更新
+* `優化` 指向 autojs6.com 的連結改為 GitHub 上的地址 (該域名將於 2027 年 3 月到期)
 
 # v6.8.41
 
@@ -256,7 +258,7 @@
 * `優化` AutoJs4 執行時參考文件: 補充 "com.stardust 兼容類" 小節, 說明 com.stardust 前綴的類名如何映射到 AutoJs6 的實現 (完整映射, 部分映射與不再提供三類), 改名映射對 importClass 全局名的影響, 以及 Class.forName 不受映射影響
 * `優化` 3-Block Compose 設計器參考文檔: 插件內置可視化設計器的入口與工程檔案, 編輯頁的畫布 / 大綱 / 屬性 / 狀態 / 組件面板, 橫豎屏版面與草稿, 可識別的腳本子集與往返規則, 與 AutoJs6 編輯器的雙向交接, 匯入來源的寫回與重新匯入, 預覽狀態與互動預覽及其與實際運行的差異, TSX 工程 (經 TypeScript Engine 解析, 缺少時唯讀打開), 互動預覽中在沙盒運行 JavaScript 工程的腳本與控制台 (Android 8.0 或更高版本), UI (XML) 工程 (1.6.0 起: 原樣編輯 ui 模式腳本的 XML 佈局, 畫布由 AutoJs6 的預覽服務繪製, 事件樁與綁定值面板), 以及當前限制; 1.7.0 起 UI (XML) 工程的互動預覽由 AutoJs6 真實運行整份腳本 (Android 13 起), 新增 "在預覽中運行 UI 腳本" 小節說明條件, 停止規則, 控制台與和真實運行的差異; 1.8.0 起新增 "預覽差異" 一節 (在預覽中與在 AutoJs6 中運行行為不同的寫法) 與 "XML 文件與文件夾工程" 一節 (以字面量路徑引用的 XML 佈局檔案, 存為 / 新建 XML 文件, 文件夾工程與 project.json, zip 匯入匯出, 交給 AutoJs6 運行與匯入, 外部文檔的文件夾授權, 預覽中的工程檔案, Android 原生 XML 的編輯與檢查)
 * `優化` Android XML 屬性參考: UI 原生 Android XML 佈局中每個 View 類可設定與不能設定的 android: / app: 屬性, 取值格式, 枚舉與標誌名, 起始 API 與設定方式, 以及各父佈局接受的佈局參數; 用戶界面參考補充工程資源 (res/ 目錄, 限定符目錄與 vector 矢量圖)
-* `優化` [API 參考](https://docs.autojs6.com/#/documentation) 補齊 Files 與 RootAutomator 成員, 色彩結果容器, WebView 上下文和可選參數多載, 校正位元組附加與滑動參數, 同步座標縮放說明, 說明 setScaleBases 失敗時不修改或佔用基數, 以及基數 setter 的整數轉換規則
+* `優化` [API 參考](https://supermonster003.github.io/AutoJs6-Documentation/#/documentation) 補齊 Files 與 RootAutomator 成員, 色彩結果容器, WebView 上下文和可選參數多載, 校正位元組附加與滑動參數, 同步座標縮放說明, 說明 setScaleBases 失敗時不修改或佔用基數, 以及基數 setter 的整數轉換規則
 * `優化` 相簿 (Gallery) 模組參考: 3-Maple Image 插件提供的 gallery 物件, 包括選圖, 檢視器會話, 編輯與無介面轉換, 檔案由 AutoJs6 讀寫的邊界, 相片存取權限與錯誤代碼, 以及 GalleryViewSession 類型
 * `優化` files.batchRename 參考: Batch Rename 插件提供的批量重新命名, 包括方案預覽與逐項排除, 執行, 復原與歷史批次, 選項與替換變數, 衝突策略, 結果物件及錯誤代碼
 * `優化` plugins.tools 參考: AutoJs6 插件自我描述的工具, 包括列出工具與提供者, 同步與異步調用, 圖片 / 文件參數與輸出文件, 結果物件及錯誤

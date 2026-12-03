@@ -117,9 +117,11 @@ El plugin no tiene interfaz independiente. AutoJs6 lo descubre y valida cuando e
 
 # v6.8.42
 
-###### 2026/11/17
+###### 2026/12/03
 
 * `Mejora` Icono del plugin rediseñado como una figura de un solo color sobre fondo transparente, bien visible en los temas claro y oscuro
+* `Mejora` Documentación incluida sincronizada con AutoJs6 6.8.1 (la última versión): Overview empieza con un aviso sobre el fin del mantenimiento; nuevos capítulos como Upgrade to 6.8, Companion Pack, Project Config, Debugging, Debug Scripts, PDF, Xlsx, Alarms, Camera, Video y Audio, y las demás páginas actualizadas en consecuencia
+* `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)
 
 # v6.8.41
 
@@ -173,8 +175,8 @@ app/src/main/assets/doc/CHANGELOG-*.md
 
 ******
 
-- [AutoJs6](https://docs.autojs6.com/)
-- [AutoJs6 Documentation](https://docs.autojs6.com/)
+- [AutoJs6](https://supermonster003.github.io/AutoJs6-Documentation/)
+- [AutoJs6 Documentation](https://supermonster003.github.io/AutoJs6-Documentation/)
 
 
 [16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/blob/master/docs/16kb.md)

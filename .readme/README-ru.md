@@ -117,9 +117,11 @@ OfflineDocsPluginInfoService публикует PluginInfo через IPluginInf
 
 # v6.8.42
 
-###### 2026/11/17
+###### 2026/12/03
 
 * `Улучшение` Значок плагина перерисован в виде одноцветного изображения на прозрачном фоне и хорошо различим в светлой и тёмной темах
+* `Улучшение` Встроенная документация синхронизирована с AutoJs6 6.8.1 (последняя версия): Overview начинается с уведомления о прекращении поддержки; добавлены главы Upgrade to 6.8, Companion Pack, Project Config, Debugging, Debug Scripts, PDF, Xlsx, Alarms, Camera, Video, Audio и другие, остальные страницы обновлены соответственно
+* `Улучшение` Ссылки на autojs6.com заменены адресами на GitHub (срок регистрации домена истекает в марте 2027 года)
 
 # v6.8.41
 
@@ -173,8 +175,8 @@ app/src/main/assets/doc/CHANGELOG-*.md
 
 ******
 
-- [AutoJs6](https://docs.autojs6.com/)
-- [AutoJs6 Documentation](https://docs.autojs6.com/)
+- [AutoJs6](https://supermonster003.github.io/AutoJs6-Documentation/)
+- [AutoJs6 Documentation](https://supermonster003.github.io/AutoJs6-Documentation/)
 
 
 [16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/blob/master/docs/16kb.md)

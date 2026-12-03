@@ -117,9 +117,11 @@ category=offline-docs
 
 # v6.8.42
 
-###### 2026/11/17
+###### 2026/12/03
 
 * `تحسين` أُعيد تصميم أيقونة الملحق كرسم بلون واحد على خلفية شفافة يظهر بوضوح في السمتين الفاتحة والداكنة
+* `تحسين` مزامنة الوثائق المرفقة مع AutoJs6 6.8.1 (الإصدار الأخير): تبدأ صفحة Overview بإشعار عن انتهاء الصيانة; وأُضيفت فصول منها Upgrade to 6.8 وCompanion Pack وProject Config وDebugging وDebug Scripts وPDF وXlsx وAlarms وCamera وVideo وAudio, وحُدِّثت الصفحات الأخرى تبعا لذلك
+* `تحسين` استبدال الروابط التي تشير إلى autojs6.com بعناوينها على GitHub (ينتهي النطاق في مارس 2027)
 
 # v6.8.41
 
@@ -173,8 +175,8 @@ app/src/main/assets/doc/CHANGELOG-*.md
 
 ******
 
-- [AutoJs6](https://docs.autojs6.com/)
-- [AutoJs6 Documentation](https://docs.autojs6.com/)
+- [AutoJs6](https://supermonster003.github.io/AutoJs6-Documentation/)
+- [AutoJs6 Documentation](https://supermonster003.github.io/AutoJs6-Documentation/)
 
 
 [16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/blob/master/docs/16kb.md)
