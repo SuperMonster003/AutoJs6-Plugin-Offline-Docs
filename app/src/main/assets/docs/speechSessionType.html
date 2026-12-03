@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>听写会话 (SpeechSession) | AutoJs6 文档 - 6.8.0</title>
+    <title>听写会话 (SpeechSession) | AutoJs6 文档 - 6.8.1</title>
     <link rel="stylesheet" href="assets/fonts.css">
     <link rel="stylesheet" href="assets/style.css">
     <link rel="stylesheet" href="assets/sh.css">
@@ -29,7 +29,6 @@
 <div class="line"></div>
 
 <ul>
-<li><a class="nav-manual" href="manual.html">Manual - AutoJs6 使用手册</a></li>
 <li><a class="nav-runtimeApis" href="runtimeApis.html">Runtime APIs - 运行时 API</a></li>
 <li><a class="nav-projectConfig" href="projectConfig.html">Project Config - 项目配置</a></li>
 <li><a class="nav-qa" href="qa.html">Q &amp; A - 疑难解答</a></li>
@@ -242,8 +241,8 @@
 <div class="line"></div>
 
 <ul>
-<li><a class="nav-http-project-autojs6-com" href="http://project.autojs6.com">GitHub - 应用项目地址</a></li>
-<li><p><a class="nav-http-docs-project-autojs6-com" href="http://docs-project.autojs6.com">GitHub - 文档项目地址</a></p>
+<li><a class="nav-https-github-com-SuperMonster003-AutoJs6" href="https://github.com/SuperMonster003/AutoJs6">GitHub - 应用项目地址</a></li>
+<li><p><a class="nav-https-github-com-SuperMonster003-AutoJs6-Documentation" href="https://github.com/SuperMonster003/AutoJs6-Documentation">GitHub - 文档项目地址</a></p>
 </li>
 <li><p><a class="nav-terminalSessionType" href="terminalSessionType.html">TerminalSession - 终端会话</a></p>
 </li>
@@ -256,7 +255,7 @@
 
     <div id="column1" data-id="speechSessionType" class="interior">
         <header>
-            <h1>AutoJs6 文档 - 6.8.0</h1>
+            <h1>AutoJs6 文档 - 6.8.1</h1>
             <div id="gtoc">
                 <p class="index">
                     <a href="index.html" name="toc">索引</a>
@@ -517,7 +516,7 @@ session.on(&#39;end&#39;, () =&gt; console.log(session.result()));
 <tr>
 <td><code>ready</code></td>
 <td><code>({ sessionId, modelId, leaseId? })</code></td>
-<td>模型已加载, 开始收音或接受输入; 以 <code>keepLoaded</code> 打开时带租约的 <code>leaseId</code> (AutoJs6 6.8.1 起, 见 <a href="speech.html#speech_6">引擎预热与保留</a>)</td>
+<td>模型已加载, 开始收音或接受输入; 以 <code>keepLoaded</code> 打开时带租约的 <code>leaseId</code> (AutoJs6 6.8.1 起, 见 <a href="speech.html#speech_7">引擎预热与保留</a>)</td>
 </tr>
 <tr>
 <td><code>partial</code></td>
@@ -526,7 +525,7 @@ session.on(&#39;end&#39;, () =&gt; console.log(session.result()));
 </tr>
 <tr>
 <td><code>final</code></td>
-<td><code>({ text, segmentIndex, startMillis, endMillis, language?, tags? })</code></td>
+<td><code>({ text, segmentIndex, startMillis, endMillis, language?, tags?, words? })</code></td>
 <td>一句话的最终文字; 时间相对会话的音频开头, 单位为毫秒</td>
 </tr>
 <tr>
@@ -558,7 +557,8 @@ session.on(&#39;end&#39;, () =&gt; console.log(session.result()));
 </table>
 <ul>
 <li><code>final</code> 的 <code>language</code> 为识别出的语种 (SenseVoice), <code>tags</code> 可能含 <code>emotion</code> 与 <code>event</code> (SenseVoice 的情感与声音事件标签).</li>
-<li><code>warning</code> 的常见代码: <code>PERMISSION_DENIED</code> (收到的是静音, 或麦克风前台服务被拒绝, 见 <a href="speech.html#speech_3">麦克风会话与后台收音</a>), <code>INVALID_OPTIONS</code> (模型不支持热词, 或不认识语言提示).</li>
+<li><code>final</code> 的 <code>words</code> 为每个字词的 <code>{ text, startMillis, endMillis }</code>, 只在会话选项 <code>timestamps</code> 为 <code>true</code> 且插件与模型提供时间时存在 (AutoJs6 6.8.1 及以上, 3-Macaw Speech 1.7.0 起), 见 <a href="speech.html#speech_9">字词时间戳</a>; <code>partial</code> 不带 <code>words</code>.</li>
+<li><code>warning</code> 的常见代码: <code>PERMISSION_DENIED</code> (收到的是静音, 或麦克风前台服务被拒绝, 见 <a href="speech.html#speech_3">麦克风会话与后台收音</a>), <code>MICROPHONE_BUSY</code> (其他应用正在录音, 插件被静音, 见 <a href="speech.html#speech_6">与其他应用同时录音</a>; AutoJs6 6.8.1 与 3-Macaw Speech 1.7.0 起), <code>INVALID_OPTIONS</code> (模型不支持热词, 或不认识语言提示), <code>FEATURE_UNAVAILABLE</code> (要求了 <code>timestamps</code> 而插件或模型不提供字词时间, 见 <a href="speech.html#speech_9">字词时间戳</a>).</li>
 <li><code>end</code> 的原因: <code>&#39;stopped&#39;</code> (调用 <code>stop</code>), <code>&#39;timeout&#39;</code> (达到 <code>timeoutMillis</code>), <code>&#39;maxDuration&#39;</code> (达到 <code>maxDurationMillis</code>), <code>&#39;cancelled&#39;</code> (调用 <code>cancel</code>), <code>&#39;error&#39;</code> (插件侧失败或插件进程退出, 此时先触发 <code>code</code> 为 <code>SESSION_CLOSED</code> 等的 <code>error</code>), <code>&#39;overflow&#39;</code> (脚本积压的事件超过 512 条或 8 MiB, 先触发 <code>code</code> 为 <code>LIMIT_EXCEEDED</code> 的 <code>error</code>, 积压的事件被丢弃, 插件会话随之取消).</li>
 <li>唤醒会话结束时, 仍在进行的听写轮次先以相同原因触发自己的 <code>end</code>.</li>
 </ul>

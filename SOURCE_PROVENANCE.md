@@ -1,10 +1,10 @@
 # Source provenance
 
 - Source repository: `SuperMonster003/AutoJs6-Documentation`
-- Source base commit: `78c42a90282975864263dd08522ec0efbb02c778`
+- Source base commit: `805493eedec50c2e8e82715f79588f557a164f6f`
 - Source path: `api`
 - Source generator: `generator/auto-generate-for-autojs6.bat`
-- Documentation version: `6.8.0`
+- Documentation version: `6.8.1`
 - Content metadata: File count, total bytes, and canonical content SHA-256 are derived from the current `app/src/main/assets/docs` tree at build time and written to the manifest and inventory.
 
 The recorded base commit identifies the Git basis of the official
