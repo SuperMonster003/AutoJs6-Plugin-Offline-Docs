@@ -8,7 +8,7 @@
     </picture>
   </p>
 
-  <p>AutoJs6용 오프라인 문서 6.8.0 콘텐츠 플러그인</p>
+  <p>AutoJs6용 오프라인 문서 6.8.1 콘텐츠 플러그인</p>
 
   <p>
     <a href="https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/releases"><img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/SuperMonster003/AutoJs6-Plugin-Offline-Docs?label=Release"/></a>
@@ -42,7 +42,7 @@
 
 ******
 
-AutoJs6 Offline Documentation 플러그인은 전체 6.8.0 문서 사이트를 독립적으로 설치할 수 있는 콘텐츠 패키지로 제공합니다.
+AutoJs6 Offline Documentation 플러그인은 전체 6.8.1 문서 사이트를 독립적으로 설치할 수 있는 콘텐츠 패키지로 제공합니다.
 
 ******
 
@@ -54,10 +54,10 @@ AutoJs6 Offline Documentation 플러그인은 전체 6.8.0 문서 사이트를 �
 applicationId=io.github.supermonster003.autojs6.plugin.offlinedocs
 pluginId=offline-docs
 engine=offline-docs
-variant=6.8.0
+variant=6.8.1
 contractVersion=1
 requiredHostVersionCode=5240
-contentVersion=6.8.0
+contentVersion=6.8.1
 contentFormat=autojs6-static-html-v1
 assetRoot=docs
 entryPoint=index.html

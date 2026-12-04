@@ -8,7 +8,7 @@
     </picture>
   </p>
 
-  <p>Plugin de contenido de documentación sin conexión 6.8.0 para AutoJs6</p>
+  <p>Plugin de contenido de documentación sin conexión 6.8.1 para AutoJs6</p>
 
   <p>
     <a href="https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/releases"><img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/SuperMonster003/AutoJs6-Plugin-Offline-Docs?label=Release"/></a>
@@ -42,7 +42,7 @@ El README.md actual admite los siguientes idiomas:
 
 ******
 
-El plugin Offline Documentation de AutoJs6 proporciona el sitio completo de documentación 6.8.0 como paquete de contenido instalable por separado.
+El plugin Offline Documentation de AutoJs6 proporciona el sitio completo de documentación 6.8.1 como paquete de contenido instalable por separado.
 
 ******
 
@@ -54,10 +54,10 @@ El plugin Offline Documentation de AutoJs6 proporciona el sitio completo de docu
 applicationId=io.github.supermonster003.autojs6.plugin.offlinedocs
 pluginId=offline-docs
 engine=offline-docs
-variant=6.8.0
+variant=6.8.1
 contractVersion=1
 requiredHostVersionCode=5240
-contentVersion=6.8.0
+contentVersion=6.8.1
 contentFormat=autojs6-static-html-v1
 assetRoot=docs
 entryPoint=index.html

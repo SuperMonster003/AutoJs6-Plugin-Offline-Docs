@@ -8,7 +8,7 @@
     </picture>
   </p>
 
-  <p>إضافة محتوى التوثيق دون اتصال 6.8.0 لتطبيق AutoJs6</p>
+  <p>إضافة محتوى التوثيق دون اتصال 6.8.1 لتطبيق AutoJs6</p>
 
   <p>
     <a href="https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/releases"><img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/SuperMonster003/AutoJs6-Plugin-Offline-Docs?label=Release"/></a>
@@ -42,7 +42,7 @@
 
 ******
 
-توفر إضافة Offline Documentation لتطبيق AutoJs6 موقع التوثيق الكامل 6.8.0 كحزمة محتوى قابلة للتثبيت بشكل مستقل.
+توفر إضافة Offline Documentation لتطبيق AutoJs6 موقع التوثيق الكامل 6.8.1 كحزمة محتوى قابلة للتثبيت بشكل مستقل.
 
 ******
 
@@ -54,10 +54,10 @@
 applicationId=io.github.supermonster003.autojs6.plugin.offlinedocs
 pluginId=offline-docs
 engine=offline-docs
-variant=6.8.0
+variant=6.8.1
 contractVersion=1
 requiredHostVersionCode=5240
-contentVersion=6.8.0
+contentVersion=6.8.1
 contentFormat=autojs6-static-html-v1
 assetRoot=docs
 entryPoint=index.html

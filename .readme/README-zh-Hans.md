@@ -8,7 +8,7 @@
     </picture>
   </p>
 
-  <p>适用于 AutoJs6 的 6.8.0 离线文档内容插件</p>
+  <p>适用于 AutoJs6 的 6.8.1 离线文档内容插件</p>
 
   <p>
     <a href="https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/releases"><img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/SuperMonster003/AutoJs6-Plugin-Offline-Docs?label=Release"/></a>
@@ -42,7 +42,7 @@
 
 ******
 
-AutoJs6 Offline Documentation 插件将完整的 6.8.0 文档站点作为可独立安装的内容包提供.
+AutoJs6 Offline Documentation 插件将完整的 6.8.1 文档站点作为可独立安装的内容包提供.
 
 ******
 
@@ -54,10 +54,10 @@ AutoJs6 Offline Documentation 插件将完整的 6.8.0 文档站点作为可独�
 applicationId=io.github.supermonster003.autojs6.plugin.offlinedocs
 pluginId=offline-docs
 engine=offline-docs
-variant=6.8.0
+variant=6.8.1
 contractVersion=1
 requiredHostVersionCode=5240
-contentVersion=6.8.0
+contentVersion=6.8.1
 contentFormat=autojs6-static-html-v1
 assetRoot=docs
 entryPoint=index.html

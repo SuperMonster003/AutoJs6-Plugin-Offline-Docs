@@ -8,7 +8,7 @@
     </picture>
   </p>
 
-  <p>適用於 AutoJs6 的 6.8.0 離線說明文件內容外掛</p>
+  <p>適用於 AutoJs6 的 6.8.1 離線說明文件內容外掛</p>
 
   <p>
     <a href="https://github.com/SuperMonster003/AutoJs6-Plugin-Offline-Docs/releases"><img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/SuperMonster003/AutoJs6-Plugin-Offline-Docs?label=Release"/></a>
@@ -42,7 +42,7 @@
 
 ******
 
-AutoJs6 Offline Documentation 外掛將完整的 6.8.0 說明文件網站作為可獨立安裝的內容套件提供.
+AutoJs6 Offline Documentation 外掛將完整的 6.8.1 說明文件網站作為可獨立安裝的內容套件提供.
 
 ******
 
@@ -54,10 +54,10 @@ AutoJs6 Offline Documentation 外掛將完整的 6.8.0 說明文件網站作為�
 applicationId=io.github.supermonster003.autojs6.plugin.offlinedocs
 pluginId=offline-docs
 engine=offline-docs
-variant=6.8.0
+variant=6.8.1
 contractVersion=1
 requiredHostVersionCode=5240
-contentVersion=6.8.0
+contentVersion=6.8.1
 contentFormat=autojs6-static-html-v1
 assetRoot=docs
 entryPoint=index.html
