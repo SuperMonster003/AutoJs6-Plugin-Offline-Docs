@@ -117,7 +117,7 @@ The plugin has no standalone interface. AutoJs6 discovers and validates it on de
 
 # v6.8.42
 
-###### 2026/12/03
+###### 2026/12/05
 
 * `Improvement` Redesigned the plugin icon as a single-color glyph on a transparent background that stays clear in both light and dark themes
 * `Improvement` Bundled documentation synced to AutoJs6 6.8.1 (the final version): Overview opens with a notice on the end of maintenance; new chapters include Upgrade to 6.8, Companion Pack, Project Config, Debugging, Debug Scripts, PDF, Xlsx, Alarms, Camera, Video and Audio, and the other pages are updated accordingly

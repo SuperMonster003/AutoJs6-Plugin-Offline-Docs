@@ -6,7 +6,7 @@
   "changelog_label_dependency": "Dependency",
   "$data": {
     "v6.8.42": {
-      "released_date": "2026/12/03",
+      "released_date": "2026/12/05",
       "improvement": [
         "Redesigned the plugin icon as a single-color glyph on a transparent background that stays clear in both light and dark themes",
         "Bundled documentation synced to AutoJs6 6.8.1 (the final version): Overview opens with a notice on the end of maintenance; new chapters include Upgrade to 6.8, Companion Pack, Project Config, Debugging, Debug Scripts, PDF, Xlsx, Alarms, Camera, Video and Audio, and the other pages are updated accordingly",

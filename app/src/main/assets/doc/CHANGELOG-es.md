@@ -6,7 +6,7 @@
 
 # v6.8.42
 
-###### 2026/12/03
+###### 2026/12/05
 
 * `Mejora` Icono del plugin rediseñado como una figura de un solo color sobre fondo transparente, bien visible en los temas claro y oscuro
 * `Mejora` Documentación incluida sincronizada con AutoJs6 6.8.1 (la última versión): Overview empieza con un aviso sobre el fin del mantenimiento; nuevos capítulos como Upgrade to 6.8, Companion Pack, Project Config, Debugging, Debug Scripts, PDF, Xlsx, Alarms, Camera, Video y Audio, y las demás páginas actualizadas en consecuencia

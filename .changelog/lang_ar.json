@@ -6,7 +6,7 @@
   "changelog_label_dependency": "تبعية",
   "$data": {
     "v6.8.42": {
-      "released_date": "2026/12/03",
+      "released_date": "2026/12/05",
       "improvement": [
         "أُعيد تصميم أيقونة الملحق كرسم بلون واحد على خلفية شفافة يظهر بوضوح في السمتين الفاتحة والداكنة",
         "مزامنة الوثائق المرفقة مع AutoJs6 6.8.1 (الإصدار الأخير): تبدأ صفحة Overview بإشعار عن انتهاء الصيانة; وأُضيفت فصول منها Upgrade to 6.8 وCompanion Pack وProject Config وDebugging وDebug Scripts وPDF وXlsx وAlarms وCamera وVideo وAudio, وحُدِّثت الصفحات الأخرى تبعا لذلك",

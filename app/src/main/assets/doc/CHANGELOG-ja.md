@@ -6,7 +6,7 @@
 
 # v6.8.42
 
-###### 2026/12/03
+###### 2026/12/05
 
 * `改善` プラグインのアイコンを透明な背景の単色の図案に作り直し, ライトテーマとダークテーマのどちらでも見やすく
 * `改善` 同梱ドキュメントを AutoJs6 6.8.1 (最後のバージョン) に同期. Overview の冒頭にメンテナンス終了の案内を追加し, Upgrade to 6.8, Companion Pack, Project Config, Debugging, Debug Scripts, PDF, Xlsx, Alarms, Camera, Video, Audio などの章を追加, ほかのページも合わせて更新

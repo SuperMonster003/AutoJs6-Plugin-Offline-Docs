@@ -117,7 +117,7 @@ Le plugin ne possède pas d'interface autonome. AutoJs6 le découvre et le valid
 
 # v6.8.42
 
-###### 2026/12/03
+###### 2026/12/05
 
 * `Amélioration` Icône du plugin redessinée en un motif monochrome sur fond transparent, bien lisible avec les thèmes clair et sombre
 * `Amélioration` Documentation intégrée synchronisée avec AutoJs6 6.8.1 (la dernière version): Overview commence par un avis sur la fin de la maintenance; nouveaux chapitres dont Upgrade to 6.8, Companion Pack, Project Config, Debugging, Debug Scripts, PDF, Xlsx, Alarms, Camera, Video et Audio, et mise à jour des autres pages en conséquence

@@ -117,7 +117,7 @@ OfflineDocsPluginInfoService는 IPluginInfoProvider를 통해 PluginInfo를 제�
 
 # v6.8.42
 
-###### 2026/12/03
+###### 2026/12/05
 
 * `개선` 플러그인 아이콘을 투명 배경의 단색 그림으로 새로 디자인하여 밝은 테마와 어두운 테마 모두에서 잘 보이도록 함
 * `개선` 오프라인 문서를 AutoJs6 6.8.1 (마지막 버전)에 맞춰 동기화. Overview 첫머리에 유지 관리 종료 안내를 추가하고 Upgrade to 6.8, Companion Pack, Project Config, Debugging, Debug Scripts, PDF, Xlsx, Alarms, Camera, Video, Audio 등의 장을 추가, 나머지 페이지도 함께 갱신
